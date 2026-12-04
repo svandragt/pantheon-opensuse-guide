@@ -1,0 +1,5 @@
+# osc checkouts: <project>/<package>
+home:*/
+openSUSE:*/
+*.rpm
+X11:*/
