@@ -1,5 +1,7 @@
 # Pantheon on openSUSE
 
+![Pantheon desktop on openSUSE Tumbleweed with Fastfetch in a terminal](images/pantheon-desktop.png)
+
 Install the elementary OS desktop on Leap 16.0 or Tumbleweed. These commands use X11:Pantheon and the Pacifika OBS branch. Priority 90 makes zypper prefer the branch packages where the two repositories overlap.
 
 ## Leap 16.0
