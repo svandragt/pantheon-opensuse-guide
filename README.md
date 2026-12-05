@@ -16,7 +16,7 @@ sudo systemctl set-default graphical.target
 
 Reboot and choose Secure Session (Wayland) or Classic Session (X11) at the login screen.
 
-## Tumbleweed
+## Tumbleweed (rolling)
 
 ```sh
 sudo zypper ar -f https://download.opensuse.org/repositories/X11:/Pantheon/openSUSE_Factory/X11:Pantheon.repo
